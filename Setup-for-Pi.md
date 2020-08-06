@@ -1,5 +1,3 @@
-# Ohbot Python setup for Pi
-
 <a href="http://whoosh.co.uk/ohbothelp/images/eyes.gif" target="_blank"><img src="http://whoosh.co.uk/ohbothelp/images/eyes.gif" border="0" width = "30%"/></a>
 
 This package is a starting point for people wanting to use Python 3 on a Raspberry Pi to control Ohbot. 
