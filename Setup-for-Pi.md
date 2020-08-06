@@ -22,43 +22,10 @@ sudo apt-get install festival
 sudo pip3 install ohbot
 ```
 
-Additonal voices can be used by installing ```espeak``` and ```pico2wave```
-
- ```
- sudo apt-get install espeak
- sudo apt-get install libttspico-utils
- ```
- 
-| Library    | Use         | Terminal command to install  |Link |
-| ---------- |-------------| -----------------------------|-----|
-| ohbot   | Interface with Ohbot          | ```sudo pip3 install ohbot``` |[ohbot](https://github.com/ohbot/ohbot-python/) |
-| festival    | Generate text to speech  | ```sudo apt-get install festival```  |- |
-| espeak (optional)    | Generate text to speech  | ```sudo apt-get install espeak```  |[espeak](http://espeak.sourceforge.net/) |
-| pico2wave (optional)    | Generate text to speech  | ```sudo apt-get install libttspico-utils```  |-|
-| lxml    | Import settings file          | ```sudo apt-get install python3-lxml``` |[lxml](https://github.com/lxml/lxml) |
-| serial    | Communicate with serial port | Included with Ohbot |[pyserial](https://github.com/pyserial/pyserial/) |
-| threading    | Run multiple threads     | Included in Python 3  |- |
-| os    | Send commands to festival       | Included in Python 3  |- |
-| time    | Run timers                    | Included in Python 3  |- |
-
-
 Ohbot is tested with Python 3 running on a Raspberry Pi 3 Model B. 
 
 To upgrade to the latest version of the library run the following in the console:
 ```sudo pip3 install ohbot --upgrade```
-
-
-Ohbot library files (these will be installed with the `pip3 install ohbot` command above):
-
-| File    | Use         |
-| ---------- |------------|
-| ohbot.py   | Ohbot package |
-| MotorDefinionsv21.omd    | Motor settings file |
-| OhbotSpeech.csv    | Speech database file |
-| OhbotSettings.xml    | Settings file |
-| Sounds/    | Folder containing Ohbot preset sound files |
-
-_Note: The text to speech module Festival will generate an audio file, ‘ohbotspeech.wav’ and a text file ‘phonemes.txt’ inside your working folder._
 
 ---
 
