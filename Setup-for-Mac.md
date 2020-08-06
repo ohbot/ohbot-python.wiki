@@ -1,15 +1,10 @@
 <a href="http://whoosh.co.uk/ohbothelp/images/eyes.gif" target="_blank"><img src="http://whoosh.co.uk/ohbothelp/images/eyes.gif" border="0" width = "30%"/></a>
 
-
-Background
------
-
 These instructions allow you to program your Ohbot using Python on a Mac.
 
 More information about Ohbot can be found on [ohbot.co.uk.](http://www.ohbot.co.uk)
 
 Please contact [info@ohbot.co.uk.](info@ohbot.co.uk) if you have any problems installing or running Ohbot.
-
 
 Setup
 --------
@@ -24,38 +19,9 @@ You can find the Terminal app by searching for it in spotlight.
 
 <a href="https://github.com/ohbot/ohbot-python/blob/master/images/ss.png" target="_blank"><img src="https://github.com/ohbot/ohbot-python/blob/master/images/ss.png" border="0" width = "60%"/></a>
 
-Dependencies
-----------
-
-The ``pip3 install ohbot`` command will install the following libraries:
-
-
-| Library    | Use         | Terminal command to install  |Link |
-| ---------- |-------------| -----------------------------|-----|
-| ohbot   | Interface with Ohbot          | ```pip3 install ohbot```  |[ohbot](https://github.com/ohbot/ohbotWin-python/) 
-| serial    | Communicate with serial port| ```pip3 install pyserial```  |[pyserial](https://github.com/pyserial/pyserial/) |
-| lxml    | Import settings file          | ```pip3 install lxml```  |[lxml](https://github.com/lxml/lxml) |
-| playsound    | Play sound files       | ```pip3 install playsound```  |[playsound](https://github.com/TaylorSMarks/playsound) |
-| pyobjc    | Python Objective C library       | ```pip3 install objc```  |[pyobjc](https://pypi.org/project/pyobjc/) |
-
-
-
 To upgrade to the latest version of the library run the following in the console:
 <br>
 ```sudo pip3 install ohbot --upgrade```
-
-
-Ohbot library files (these will be installed with the `sudo pip3 install ohbot` command above):
-
-| File    | Use         |
-| ---------- |------------|
-| ohbot.py   | Ohbot package |
-| MotorDefinionsv21.omd    | Motor settings file |
-| OhbotSpeech.csv    | Speech database file |
-| OhbotSettings.xml    | Settings file |
-| Sounds/    | Folder containing Ohbot preset sound files |
-
-_Note: The text to speech module will generate an audio file, ‘ohbotspeech.wav’._
 
 ---
 
